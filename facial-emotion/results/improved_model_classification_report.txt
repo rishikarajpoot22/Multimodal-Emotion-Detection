@@ -1,0 +1,15 @@
+Improved Emotion CNN - Classification Report
+
+              precision    recall  f1-score   support
+
+       angry     0.4965    0.4436    0.4686       958
+     disgust     0.8788    0.2613    0.4028       111
+        fear     0.4222    0.3418    0.3778      1024
+       happy     0.7944    0.7818    0.7881      1774
+     neutral     0.5083    0.5734    0.5389      1233
+         sad     0.4168    0.5245    0.4645      1247
+    surprise     0.7560    0.6859    0.7192       831
+
+    accuracy                         0.5743      7178
+   macro avg     0.6104    0.5160    0.5371      7178
+weighted avg     0.5837    0.5743    0.5739      7178

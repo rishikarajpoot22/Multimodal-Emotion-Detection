@@ -1,0 +1,2 @@
+Model,Best Epoch,Validation Accuracy,Test Accuracy,Macro F1 Score,Weighted F1 Score
+Improved Emotion CNN,14,0.5677464298,0.5742546670381722,0.5371132804823805,0.5739493192029516

@@ -31,3 +31,11 @@ data/
 # OS
 .DS_Store
 Thumbs.db
+# EmotionLens facial module: selected files to include
+!facial-emotion/models/
+!facial-emotion/models/emotion_cnn_improved.pth
+!facial-emotion/results/*.csv
+
+# Keep local-only files out of GitHub
+/Screenshots/
+facial-emotion/test_images/
